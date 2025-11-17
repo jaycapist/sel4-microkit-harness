@@ -1,0 +1,8 @@
+[system]
+platform = "qemu_virt_aarch64"
+image = "hello"
+
+[programs.hello]
+path = "../apps/hello/hello.elf"
+priority = 255
+stack_size = 0x4000

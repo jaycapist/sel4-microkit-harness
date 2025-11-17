@@ -1,0 +1,2 @@
+BOARD=qemu_virt_aarch64
+CONFIG=debug
